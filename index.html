@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- 1. TITLE AND PREVIEW: what search engines and link previews show -->
+<title>Your Name, Sample of Work, Project Name</title>
+<meta name="description" content="One sentence on the project: what it is, for whom, and when.">
+<meta name="author" content="Your Name">
+<meta property="og:type" content="article">
+<meta property="og:title" content="What question did this project answer?">
+<meta property="og:description" content="The project name and years. A sample of work by Your Name.">
+<!-- After you publish, add a 1200 x 630 picture and use your full address here:
+<meta property="og:url" content="https://your-site.example/">
+<meta property="og:image" content="https://your-site.example/og.jpg">
+-->
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/chivo-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<!-- 2. YOUR NAME AND MENU -->
+<div class="bar"><a class="mark" href="/">Your Name</a>
+  <nav aria-label="Main"><a href="#top" aria-current="page">Samples</a></nav></div>
+<main class="ci" id="top">
+
+  <!-- 3. OPENING: the question, the story in four short texts, the facts -->
+  <section class="ci-hero in" aria-label="About the project">
+    <div class="top"><p class="lab">Samples / Type of work</p><p class="lab">Project name, first to last year</p></div>
+    <div>
+      <h1>What question did this project answer?</h1>
+      <div class="lede">
+        <p class="l1">The situation in one sentence: what changed, and what it called for.</p>
+        <p class="la">What you were asked to do, and by whom. Keep it to two sentences.</p>
+        <p class="lb">Where you started from and the main decision you made. Name the existing work you built on, and explain why your choice was right for this project rather than how it looks.</p>
+        <p class="lc">What the project grew into. Say how many years, formats or editions it covers, and what the reader is about to see on this page.</p>
+      </div>
+      <div class="ci-meta">
+        <div><b>Role</b><span>Your role in the project</span></div>
+        <div><b>Deliverables</b><span>What you delivered, separated by commas</span></div>
+        <div><b>Skills</b><span>The skills this project shows</span></div>
+        <div><b>Systems</b><span>The tools you used</span></div>
+        <div class="ci-about"><b>About the client</b><p>Who the client is, in one sentence.</p></div>
+        <div class="ci-num"><b>In numbers</b><ul><li><strong>00</strong><span>First fact</span></li><li><strong>00</strong><span>Second fact</span></li><li><strong>00</strong><span>Third fact</span></li><li><strong>00</strong><span>Fourth fact</span></li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. THE GRID: four marks on one 3 by 3 grid. Draw yours at the top of site.js, under YOUR MARKS -->
+  <section class="ci-evo in" aria-label="How the symbol evolved">
+    <div class="wrapg">
+      <div>
+        <h2 class="lab"><b>The grid</b>One system, four marks</h2>
+        <ol id="evoL">
+          <li><button type="button" data-i="0"><span class="n">01</span><span class="t">First mark</span><span class="d">Kind of brand, year</span></button></li>
+          <li><button type="button" data-i="1"><span class="n">02</span><span class="t">Second mark</span><span class="d">Kind of brand, year</span></button></li>
+          <li><button type="button" data-i="2"><span class="n">03</span><span class="t">Third mark</span><span class="d">Kind of brand, year</span></button></li>
+          <li><button type="button" data-i="3"><span class="n">04</span><span class="t">Fourth mark</span><span class="d">Kind of brand, year</span></button></li>
+        </ol>
+        <p class="by">Say who designed each mark, and when.</p>
+      </div>
+      <div class="evo-p" id="evoP" role="img" aria-label="Animation: four marks built from the same grid of squares"><div class="evo-g" id="evoG"></div></div>
+    </div>
+  </section>
+
+  <section class="ci-dk" aria-label="Work">
+    <div class="in">
+
+      <!-- 5. LOGO, COLOURS, TYPEFACE. The colours are at the top of style.css -->
+      <div class="ci-row">
+        <div id="lc" class="lc" role="group" aria-label="The three versions of the logo">
+          <div class="tile lg w s4"><span class="lbl">Logo</span><img loading="lazy" decoding="async" width="900" height="424" src="images/logo-on-white.svg" alt="Client logo on white"></div>
+          <div class="tile lg p s4"><span class="lbl">Logo, reversed</span><img loading="lazy" decoding="async" width="900" height="424" src="images/logo-on-brand-1.svg" alt="Client logo on the first brand colour"></div>
+          <div class="tile lg gn s4"><span class="lbl on-2">Logo, on second colour</span><img loading="lazy" decoding="async" width="900" height="424" src="images/logo-on-brand-2.svg" alt="Client logo on the second brand colour"></div>
+        </div>
+        <figure class="tile s8 pal" id="pal" role="img" aria-label="Animated gradient tool that plays through the three brand colours">
+          <div class="pal-win" aria-hidden="true">
+            <div class="pal-chrome"><i class="dot-r"></i><i class="dot-y"></i><i class="dot-g"></i><span>Gradient studio</span></div>
+            <div class="pal-st" id="palSt"><div class="pal-bl" id="palBl"><i></i><i></i></div></div>
+            <div class="pal-ui">
+              <div class="pal-h"><span>Gradient</span><span class="pal-b"><span class="pb" id="palPlay">Pause</span><span class="pb">Reset</span></span></div>
+              <div class="pal-sec">Colors</div>
+              <div class="pal-r"><span class="lb">Palette</span><span class="sl" id="palSel">Main</span></div>
+              <div class="pal-c" id="palC"></div>
+              <div class="pal-sec">Motion</div>
+              <div class="pal-r"><span class="lb">Type</span><span class="sl">Flow</span></div>
+              <div class="pal-r pal-rg"><span class="lb">Blur</span><span class="trk"><span class="fill half"></span><span class="th mid"></span></span><span class="vl">50%</span></div>
+              <div class="pal-r pal-rg"><span class="lb">Position</span><span class="trk"><span class="fill" id="palFill"></span><span class="th" id="palTh"></span></span><span class="vl" id="palPos">0.0 s</span></div>
+              <div class="pal-ft">First frame</div>
+            </div>
+          </div>
+        </figure>
+        <figure class="tile s4 tf"><span class="lbl tf-label">Typeface</span>
+          <div class="tf-big">123<br>AaBb</div>
+          <div class="tf-scale"><p class="tf-1">Large title</p><p class="tf-2">Second title</p><p class="tf-3">Third title</p><p class="tf-4">Body text, one or two lines to show how it reads.</p></div>
+          <span class="tf-credit">Typeface, foundry<br>Weights used</span>
+        </figure>
+      </div>
+
+      <!-- 6. THE WORK: one picture per tile. To use yours, put it in images/ and change src, width, height and alt -->
+      <div class="ci-row"><figure class="tile s12 opening"><img class="xf" loading="lazy" decoding="async" width="1800" height="1200" src="images/opening.svg" alt="Describe the opening photo"><span class="cap pill">Caption, year</span></figure></div>
+      <div class="ci-row top"><figure class="tile s12 wide"><span class="cap pill">Wide mockup</span><img class="px wide-img" loading="lazy" decoding="async" width="1800" height="1350" src="images/wide.svg" alt="Describe the mockup"></figure></div>
+      <div class="ci-row">
+        <figure class="tile s8 portrait portrait-tile"><span class="cap pill">Item, year</span><img class="portrait-img" loading="lazy" decoding="async" width="1365" height="2048" src="images/portrait.svg" alt="Describe the photo"></figure>
+        <figure class="tile s4 object"><span class="cap pill">Object, year</span><img loading="lazy" decoding="async" width="960" height="1280" src="images/object.svg" alt="Describe the object"></figure>
+      </div>
+
+      <!-- 7. FROM PLAN TO PLACE: a drawing, your design on top of it (same size, transparent), a photo of the result -->
+      <div class="ci-row top">
+        <figure class="tile s12 pl" id="pl" role="group" aria-label="From plan to finished product">
+          <div class="pl-b">
+            <div class="pl-cp"><h2>From plan to finished product</h2><span>Pick one item and follow it from start to finish. Explain what you started from, what you had to solve, and who you worked with to get it made. This is the part of the page that shows how you work, so be specific: sizes, materials, constraints and the decisions that were yours.</span></div>
+            <div class="pl-v" id="plv" data-step="plan">
+              <div class="pl-grid"></div>
+              <div class="pl-plan"><img loading="lazy" decoding="async" width="1126" height="569" src="images/plan.svg" alt="Technical drawing of the place"><img class="ov" loading="lazy" decoding="async" width="1126" height="569" src="images/plan-mockup.svg" alt="The designs placed on the drawing"><svg viewBox="0 0 1126 569" aria-hidden="true"><path class="ln" d="M343 252V300M563 252V300"/><circle class="bd" cx="343" cy="240" r="17"/><circle class="bd" cx="563" cy="240" r="17"/><text x="343" y="240">a</text><text x="563" y="240">b</text></svg></div>
+              <ul class="pl-leg"><li><b>a</b>First item on the drawing<span>Quantity, width and height</span></li><li><b>b</b>Second item on the drawing<span>Quantity, width and height</span></li></ul>
+              <img class="ph" loading="lazy" decoding="async" width="1500" height="1000" src="images/place.svg" alt="Photo of the finished work in place">
+              <span class="cap pill c-mock">Mockup, designs placed on the plan</span><span class="cap pill c-site">In place, month and year</span>
+            </div>
+          </div>
+        </figure>
+        <figure class="tile s12 rc" id="rc2" role="group" aria-label="Detail photos, choose one">
+          <div class="tile k"><img loading="lazy" decoding="async" width="1500" height="1000" src="images/detail-1.svg" alt="Describe detail photo 1"></div>
+          <div class="tile k"><img loading="lazy" decoding="async" width="1500" height="1000" src="images/detail-2.svg" alt="Describe detail photo 2"></div>
+          <div class="tile k"><img loading="lazy" decoding="async" width="1500" height="1000" src="images/detail-3.svg" alt="Describe detail photo 3"></div>
+          <div class="tile k"><img loading="lazy" decoding="async" width="1500" height="1000" src="images/detail-4.svg" alt="Describe detail photo 4"></div>
+          <div class="rc-d"></div>
+        </figure>
+      </div>
+
+      <!-- 8. PRINT, with a short text beside it -->
+      <div class="ci-row top">
+        <figure class="tile s8 mag"><span class="cap pill">Print</span><img class="mag-img" loading="lazy" decoding="async" width="1500" height="1000" src="images/spread.svg" alt="Describe the print mockup"></figure>
+        <aside class="tile s4 press" aria-label="About the print work"><h2 class="press-title">The identity in print</h2><div class="press-list"><p class="press-intro">One sentence on where this was used.</p><p class="press-ex">Examples: title, year, format; title, year, format.</p></div></aside>
+      </div>
+
+      <!-- 9. SCREEN: the gradient plays inside the white shape of the photo. For your own photo, change clip-path in style.css (.sg-led) -->
+      <div class="ci-row top">
+        <figure class="tile s12 sg led"><span class="cap pill">On screen</span><img loading="lazy" decoding="async" width="1800" height="1200" src="images/screen.svg" alt="A studio with a large curved screen"><div class="sg-led" role="img" aria-label="Animation: a gradient of the brand colours drifts across the screen, with the client logo"><i class="b b1"></i><i class="b b2"></i><i class="b b3"></i><i class="b b4"></i><div class="lg"><img loading="lazy" decoding="async" width="900" height="424" src="images/logo-on-brand-1.svg" alt=""><span>Powered by</span><em>Partner name</em></div></div><div class="sg-glow" aria-hidden="true"></div></figure>
+      </div>
+
+      <!-- 10. YEARS: as many pictures as buttons, in the same order -->
+      <div class="ci-row"><figure class="tile s12 ed" id="ed" role="group" aria-label="Choose a year"><img loading="lazy" decoding="async" width="1800" height="1200" src="images/year-1.svg" alt="Describe the photo of year 1"><img loading="lazy" decoding="async" width="1800" height="1200" src="images/year-2.svg" alt="Describe the photo of year 2"><img loading="lazy" decoding="async" width="1800" height="1200" src="images/year-3.svg" alt="Describe the photo of year 3"><img loading="lazy" decoding="async" width="1800" height="1200" src="images/year-4.svg" alt="Describe the photo of year 4"><img loading="lazy" decoding="async" width="1800" height="1200" src="images/year-5.svg" alt="Describe the photo of year 5"><div class="ed-p"><button type="button">Year 1</button><button type="button">Year 2</button><button type="button">Year 3</button><button type="button">Year 4</button><button type="button">Year 5</button></div></figure></div>
+
+      <!-- 11. CREDITS: name everyone whose work appears on the page -->
+      <div class="credits" role="group" aria-label="Credits">
+        <dl>
+          <div><dt>Design</dt><dd>Your Name, years</dd></div>
+          <div><dt>Built on</dt><dd>Earlier work, its author, year</dd></div>
+          <div><dt>Photos</dt><dd>Photographer</dd></div>
+          <div><dt>Layout</dt><dd>Corinna Covini, free template</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- 12. CLOSING: one link, to wherever people can reach you -->
+<div class="wrap">
+  <footer class="contact" id="contact">
+    <a href="https://www.linkedin.com/" rel="noopener">LinkedIn<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19 19 5M8 5h11v11"/></svg></a>
+    <p>© Year, Your Name.</p>
+  </footer>
+</div>
+</body>
+</html>
